@@ -100,3 +100,6 @@ ionrift-workshop.lock
 ionrift-quartermaster.lock
 
 .worktrees/
+
+packs/.ci-build/
+
